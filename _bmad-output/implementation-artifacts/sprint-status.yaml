@@ -1,0 +1,82 @@
+# generated: 2025-12-31
+# project: clothing-store
+# project_key: clothing-store
+# tracking_system: file-system
+# story_location: {project-root}/_bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - SM typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2025-12-31
+project: clothing-store
+project_key: clothing-store
+tracking_system: file-system
+story_location: {project-root}/_bmad-output/implementation-artifacts
+
+development_status:
+  # Epic 1: Platform Foundation & Deployment
+  epic-1: done
+  1-1-initialize-chadnext-project: done
+  1-2-configure-database-schema-for-products-collections: done
+  1-3-set-up-cloudinary-image-infrastructure: done
+  1-4-configure-zustand-state-management: done
+  1-5-deploy-to-vercel-pro-with-environment-variables: done
+  epic-1-retrospective: optional
+
+  # Epic 2: Immersive Story Shopping Experience
+  epic-2: backlog
+  2-1-story-stream-layout-navigation-shell: backlog
+  2-2-gesture-engine-with-swipe-tap-controls: backlog
+  2-3-product-detail-overlay-with-long-press: backlog
+  2-4-add-to-cart-from-story-view: backlog
+  2-5-progress-indicators-accessibility: backlog
+  2-6-traditional-grid-view-fallback: backlog
+  epic-2-retrospective: optional
+
+  # Epic 3: Frictionless Guest Checkout
+  epic-3: backlog
+  3-1-cart-drawer-with-item-management: backlog
+  3-2-guest-checkout-form: backlog
+  3-3-stripe-payment-integration-with-digital-wallets: backlog
+  3-4-order-confirmation-notifications: backlog
+  epic-3-retrospective: optional
+
+  # Epic 4: Bulk Magic Admin Dashboard
+  epic-4: backlog
+  4-1-admin-authentication-dashboard-layout: backlog
+  4-2-bulk-image-upload-to-cloudinary: backlog
+  4-3-visual-story-sequencer-with-drag-and-drop: backlog
+  4-4-collection-metadata-publishing: backlog
+  epic-4-retrospective: optional
+
+  # Epic 5: Social Engagement & Retention
+  epic-5: backlog
+  5-1-social-sharing-with-deep-links: backlog
+  5-2-sms-notification-signup-for-next-drop: backlog
+  epic-5-retrospective: optional
